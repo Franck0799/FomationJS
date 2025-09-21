@@ -1,0 +1,568 @@
+// EXERCICES JAVASCRIPT - 30 JOURS DE JAVASCRIPT
+
+
+
+/// JOUR 2 ////
+
+console.log("=== NIVEAU 1 ===\n");
+
+// 1. Déclarer une variable challenge
+let challenge = "30 jours de JavaScript";
+
+// 2. Imprimer la chaîne
+console.log("1. Chaîne:", challenge);
+
+// 3. Imprimer la longueur
+console.log("2. Longueur:", challenge.length);
+
+// 4. Convertir en majuscules
+console.log("3. Majuscules:", challenge.toUpperCase());
+
+// 5. Convertir en minuscules
+console.log("4. Minuscules:", challenge.toLowerCase());
+
+// 6. Découper le premier mot
+console.log("5. Premier mot avec substr():", challenge.substr(0, 2));
+console.log("5. Premier mot avec substring():", challenge.substring(0, 2));
+
+// 7. Supprimer "Days Of JavaScript" de "30 Days Of JavaScript"
+let englishVersion = "30 Days Of JavaScript";
+let withoutDaysOf = englishVersion.replace("Days Of JavaScript", "").trim();
+console.log("6. Sans 'Days Of JavaScript':", withoutDaysOf);
+
+// 8. Vérifier si contient "Script"
+console.log("7. Contient 'Script':", challenge.includes("Script"));
+
+// 9. Diviser en tableau
+console.log("8. Divisé en tableau:", challenge.split());
+
+// 10. Diviser "30 Days Of JavaScript" par espaces
+console.log("9. '30 Days Of JavaScript' divisé:", englishVersion.split(" "));
+
+// 11. Diviser la chaîne des entreprises
+let companies = "Facebook, Google, Microsoft, Apple, IBM, Oracle, Amazon";
+console.log("10. Entreprises divisées:", companies.split(", "));
+
+// 12. Remplacer JavaScript par Python
+console.log("11. Remplacé par Python:", challenge.replace("JavaScript", "Python"));
+
+// 13. Caractère à l'index 15
+console.log("12. Caractère à l'index 15:", challenge.charAt(15));
+
+// 14. Code de caractère de J
+console.log("13. Code de caractère de 'J':", challenge.charCodeAt(challenge.indexOf('J')));
+
+// 15. Position de la première occurrence de 'a'
+console.log("14. Première position de 'a':", challenge.indexOf('a'));
+
+// 16. Position de la dernière occurrence de 'a'
+console.log("15. Dernière position de 'a':", challenge.lastIndexOf('a'));
+
+// 17. Phrase avec "because"
+let becauseSentence = "Vous ne pouvez pas terminer une phrase par because because because est une conjonction";
+
+// Position de la première occurrence de "because"
+console.log("16. Première position de 'because':", becauseSentence.indexOf('because'));
+
+// Position de la dernière occurrence de "because"
+console.log("17. Dernière position de 'because':", becauseSentence.lastIndexOf('because'));
+
+// Utiliser search() pour trouver "because"
+console.log("18. Position avec search():", becauseSentence.search('because'));
+
+// 18. Utiliser trim()
+let stringWithSpaces = " 30 jours de JavaScript ";
+console.log("19. Avant trim:", `"${stringWithSpaces}"`);
+console.log("19. Après trim:", `"${stringWithSpaces.trim()}"`);
+
+// 19. startsWith()
+console.log("20. Commence par '30':", englishVersion.startsWith('30'));
+
+// 20. endsWith()
+console.log("21. Se termine par 'Script':", englishVersion.endsWith('Script'));
+
+// 21. match() pour trouver tous les 'a'
+console.log("22. Tous les 'a':", challenge.match(/a/g));
+
+// 22. concat()
+let part1 = "30 jours de ";
+let part2 = "JavaScript";
+console.log("23. Concaténation:", part1.concat(part2));
+
+// 23. repeat()
+console.log("24. Répété 2 fois:", challenge.repeat(2));
+
+console.log("\n=== NIVEAU 2 ===\n");
+
+// 1. Imprimer la citation de John Holmes
+console.log("1. Citation John Holmes:");
+console.log("The quote 'There is no exercise better for the heart than reaching down and lifting people up.' by John Holmes teaches us to help one another.");
+
+// 2. Imprimer la citation de Mère Teresa
+console.log("\n2. Citation Mère Teresa:");
+console.log("\"Love is not patronizing and charity isn't about pity, it is about love. Charity and love are the same -- with charity you give love, so don't just give money but reach out your hand instead.\"");
+
+// 3. Vérifier typeof '10' === 10
+console.log("\n3. typeof '10' === 10:", typeof '10' === typeof 10);
+console.log("3. '10' converti:", parseInt('10') === 10);
+
+// 4. Vérifier parseFloat('9.8') === 10
+console.log("\n4. parseFloat('9.8') === 10:", parseFloat('9.8') === 10);
+console.log("4. Arrondi à 10:", Math.ceil(parseFloat('9.8')) === 10);
+
+// 5. Vérifier "on" dans Python et jargon
+let python = "Python";
+let jargon = "jargon";
+console.log("\n5. 'on' dans Python:", python.includes('on'));
+console.log("5. 'on' dans jargon:", jargon.includes('on'));
+
+// 6. Vérifier si "jargon" est dans la phrase
+let sentence = "J'espère que ce cours ne contient pas de jargon";
+console.log("\n6. Phrase contient 'jargon':", sentence.includes('jargon'));
+
+// 7. Nombre aléatoire entre 0 et 100
+console.log("\n7. Nombre aléatoire 0-100:", Math.floor(Math.random() * 101));
+
+// 8. Nombre aléatoire entre 50 et 100
+console.log("8. Nombre aléatoire 50-100:", Math.floor(Math.random() * 51) + 50);
+
+// 9. Nombre aléatoire entre 0 et 255
+console.log("9. Nombre aléatoire 0-255:", Math.floor(Math.random() * 256));
+
+// 10. Caractère aléatoire de "JavaScript"
+let jsString = "JavaScript";
+let randomIndex = Math.floor(Math.random() * jsString.length);
+console.log("10. Caractère aléatoire de 'JavaScript':", jsString[randomIndex]);
+
+// 11. Motif avec console.log()
+console.log("\n11. Motif:");
+console.log("1 1 1 1 1");
+console.log("2 1 2 4 8");
+console.log("3 1 3 9 27");
+console.log("4 1 4 16 64");
+console.log("5 1 5 25 125");
+
+// Version générée par boucle
+console.log("\n11. Motif généré par boucle:");
+for(let i = 1; i <= 5; i++) {
+    console.log(`${i} 1 ${i} ${i*i} ${i*i*i}`);
+}
+
+// 12. Extraire "because because because"
+let longSentence = "Vous ne pouvez pas terminer une phrase par because because because est une conjonction";
+let startPos = longSentence.indexOf('because');
+let extracted = longSentence.substr(startPos, 21); // "because because because"
+console.log("\n12. Extrait avec substr():", extracted);
+
+// Alternative plus précise
+let becausePattern = longSentence.match(/because because because/)[0];
+console.log("12. Extrait avec match():", becausePattern);
+
+
+
+
+ //// JOUR 1 /////
+
+ //EXERCICE 1,2 et 3
+
+ //les commentaires peuvent rendre le code lisible.
+// Bienvenue sur 30DaysOfJavaScript
+
+/*
+Les commentaires peuvent rendre le code lisible,
+facile à réutiliser et informatif.
+*/
+
+ //EXERCICE 4
+// variable.js - Déclaration de variables avec différents types de données
+
+// Type string (chaîne de caractères)
+let mexage = "Bonjour le monde";
+let noms = "Jean";
+
+// Type boolean (booléen)
+let estVrai = true;
+let estFaux = false;
+
+// Type undefined (indéfini)
+let variableIndefinie;
+let autreVariable = undefined;
+
+// Type null (nul)
+let variableNulle = null;
+let donneeVide = null;
+
+//EXERCICE 5
+// datatypes.js - Vérification des types de données avec typeof
+
+// // Déclaration des variables avec différents types
+// let message = "Bonjour le monde";
+// let age = 25;
+// let estVrai = true;
+// let variableIndefinie;
+// let variableNulle = null;
+// let tableau = [1, 2, 3];
+// let objet = { nom: "Jean", age: 30 };
+
+// Utilisation de l'opérateur typeof pour vérifier les types de données
+console.log("Type de 'message':", typeof message);           // string
+console.log("Type de 'age':", typeof age);                   // number
+console.log("Type de 'estVrai':", typeof estVrai);          // boolean
+console.log("Type de 'variableIndefinie':", typeof variableIndefinie); // undefined
+console.log("Type de 'variableNulle':", typeof variableNulle);         // object (particularité de JavaScript)
+console.log("Type de 'tableau':", typeof tableau);          // object
+console.log("Type de 'objet':", typeof objet);             // object
+
+// Vérifications additionnelles
+console.log("Type d'une fonction:", typeof console.log);    // function
+console.log("Type d'un nombre décimal:", typeof 3.14);     // number
+console.log("Type d'un BigInt:", typeof 123n);             // big
+
+//EXERCICE 6 : Déclarer quatre variables sans leur attribuer de valeurs
+let variable1;
+let variable2;
+let variable3;
+let variable4;
+
+//EXERCICE 7 : Déclarer quatre variables avec des valeurs attribuées
+let nom = "Marie";
+let ages = 28;
+let estEtudiant = true;
+let score = 95.5;
+
+//EXERCICE 8: Déclarer des variables sur plusieurs lignes
+let prenom = "Pierre";
+let nomFamille = "Dupont";
+let etatMatrimonial = "Célibataire";
+let pays = "France";
+let monAges = 30;
+
+//EXERCICE 9 : Déclarer des variables sur une seule ligne
+let prenom2 = "Sophie", nomFamille2 = "Martin", etatMarital2 = "Mariée", pays2 = "Canada", monAge2 = 25;
+
+//EXERCICE 10 : Déclarer myAge et yourAge et les afficher dans la console
+let monAge = 24;
+let tonAge = 27;
+
+console.log('Mon âge:', monAge);
+console.log("Votre âge:", tonAge);
+console.log("Différence d'âge:", Math.abs(monAge - tonAge), "ans");
+
+
+/// JOUR 3 ///
+
+// NIVEAU 1 //
+
+// 1. Déclaration de variables et vérification des types
+let firstName = "Jean";
+let lastName = "Dupont";
+let country = "France";
+let city = "Paris";
+let age = 25;
+let isMarried = false;
+let year = 2024;
+
+
+console.log(`firstName: ${firstName} - Type: ${typeof firstName}`);
+console.log(`lastName: ${lastName} - Type: ${typeof lastName}`);
+console.log(`country: ${country} - Type: ${typeof country}`);
+console.log(`city: ${city} - Type: ${typeof city}`);
+console.log(`age: ${age} - Type: ${typeof age}`);
+console.log(`isMarried: ${isMarried} - Type: ${typeof isMarried}`);
+console.log(`year: ${year} - Type: ${typeof year}\n`);
+
+// 2. Vérifications
+
+console.log(`Le type de "10" est-il égal à 10? ${typeof "10" === typeof 10}`);
+console.log(`parseInt('9.8') est-il égal à 10? ${parseInt('9.8') === 10}\n`);
+
+// 3. Valeurs véridiques et fausses
+
+console.log(`true: ${Boolean(true)}`);
+console.log(`"Hello": ${Boolean("Hello")}`);
+console.log(`42: ${Boolean(42)}`);
+
+
+console.log(`false: ${Boolean(false)}`);
+console.log(`0: ${Boolean(0)}`);
+console.log(`"": ${Boolean("")}\n`);
+
+// 5. Expressions de comparaison
+
+console.log(`4 > 3: ${4 > 3}`);
+console.log(`4 >= 3: ${4 >= 3}`);
+console.log(`4 < 3: ${4 < 3}`);
+console.log(`4 <= 3: ${4 <= 3}`);
+console.log(`4 == 4: ${4 == 4}`);
+console.log(`4 === 4: ${4 === 4}`);
+console.log(`4 != 4: ${4 != 4}`);
+console.log(`4 !== 4: ${4 !== 4}`);
+console.log(`4 != '4': ${4 != '4'}`);
+console.log(`4 == '4': ${4 == '4'}`);
+console.log(`4 === '4': ${4 === '4'}\n`);
+
+// 6. Longueur de chaînes
+let pythons = "Python";
+let jargons = "Jargon";
+
+console.log(`Longueur de "${python}": ${python.length}`);
+console.log(`Longueur de "${jargon}": ${jargon.length}`);
+console.log(`Python est-il plus long que Jargon? ${python.length > jargon.length}\n`);
+
+// 7. Expressions logiques
+
+console.log(`4 > 3 && 10 < 12: ${4 > 3 && 10 < 12}`);
+console.log(`4 > 3 && 10 > 12: ${4 > 3 && 10 > 12}`);
+console.log(`4 > 3 || 10 < 12: ${4 > 3 || 10 < 12}`);
+console.log(`4 > 3 || 10 > 12: ${4 > 3 || 10 > 12}`);
+console.log(`!(4 > 3): ${!(4 > 3)}`);
+console.log(`!(4 < 3): ${!(4 < 3)}`);
+console.log(`!false: ${!false}`);
+console.log(`!(4 > 3 && 10 < 12): ${!(4 > 3 && 10 < 12)}`);
+console.log(`!(4 > 3 && 10 > 12): ${!(4 > 3 && 10 > 12)}`);
+console.log(`!(4 === '4'): ${!(4 === '4')}`);
+
+let dragon = "dragon";
+console.log(`Il n'y a pas de "on" dans dragon: ${!dragon.includes("on")}`);
+console.log(`Il n'y a pas de "on" dans python: ${!python.toLowerCase().includes("on")}\n`);
+
+// 8. information sur la Date
+
+let now = new Date();
+console.log(`Année actuelle: ${now.getFullYear()}`);
+console.log(`Mois actuel (nombre): ${now.getMonth() + 1}`);
+console.log(`Date du jour: ${now.getDate()}`);
+console.log(`Jour de la semaine (nombre): ${now.getDay()}`);
+console.log(`Heures actuelles: ${now.getHours()}`);
+console.log(`Minutes actuelles: ${now.getMinutes()}`);
+console.log(`Secondes depuis le 1er janvier 1970: ${now.getTime()}\n`);
+
+/// NIVEAU 2 ///
+
+// 9. Aire du triangle (simulation avec des valeurs)
+function aireTriangle() 
+{
+    // Simulation de l'entrée utilisateur
+    let base = 20;
+    let height = 10;
+    let area = 0.5 * base * height;
+   
+    console.log(`Base: ${base}, Hauteur: ${height}`); // premiere methode
+    console.log(`L'aire du triangle est ${area}\n`); // deuxieme methode
+}
+aireTriangle();
+
+// 10. Périmètre du triangle
+function perimetreTriangle()
+ {
+    let a = 5, b = 4, c = 3;
+    let perimeter = a + b + c;
+    
+    console.log(`Côté a: ${a}, Côté b: ${b}, Côté c: ${c}`);
+    console.log(`Le périmètre du triangle est ${perimeter}\n`);
+}
+perimetreTriangle();
+
+// 11. Rectangle
+function Rectangle() 
+{
+    let length = 10, width = 5;
+    let area = length * width;
+    let perimeter = 2 * (length + width);
+   
+    console.log(`Longueur: ${length}, Largeur: ${width}`);
+    console.log(`Aire: ${area}, Périmètre: ${perimeter}\n`);
+}
+Rectangle();
+
+// 12. Cercle
+function cercle()
+ {
+    let radius = 7;
+    let pi = 3.14;
+    let area = pi * radius * radius;
+    let circumference = 2 * pi * radius;
+    
+    console.log(`Rayon: ${radius}`);
+    console.log(`Aire: ${area}, Circonférence: ${circumference}\n`);
+}
+cercle();
+
+// 13. Équation linéaire y = 2x - 2
+
+
+// 14. Pente entre deux points
+
+
+// 15. Équation quadratique y = x² + 6x + 9
+
+
+// 16. Calcul de salaire
+function salaire() 
+{
+    let hours = 40;
+    let ratePerHour = 28;
+    let weeklySalary = hours * ratePerHour;
+ 
+    console.log(`Heures: ${hours}, Tarif/heure: ${ratePerHour}`);
+    console.log(`Votre salaire hebdomadaire est ${weeklySalary}\n`);
+}
+salaire();
+
+// 17. Longueur du nom
+function nomLong() {
+    let myName = "Alexandre";
+   
+    if (myName.length > 7) {
+        console.log(`Votre nom ${myName} est long`);
+    } else {
+        console.log(`Votre nom ${myName} est court`);
+    }
+    console.log();
+}
+nomLong();
+
+// 18. Comparaison prénom/nom de famille
+function compareNoms() {
+    let firstName = 'Alexandre';
+    let lastName = 'Martin';
+   
+    if (firstName.length > lastName.length) {
+        console.log(`Votre prénom, ${firstName} est plus long que votre nom de famille, ${lastName}`);
+    } else if (lastName.length > firstName.length) {
+        console.log(`Votre nom de famille, ${lastName} est plus long que votre prénom, ${firstName}`);
+    } else {
+        console.log(`Votre prénom et votre nom de famille ont la même longueur`);
+    }
+    console.log();
+}
+compareNoms();
+
+// 19. Comparaison d'âges
+
+function compareAges() {
+    let myAge = 30;
+    let yourAge = 25;
+    let difference = Math.abs(myAge - yourAge);
+   
+    if (myAge > yourAge) {
+        console.log(`J'ai ${difference} ans de plus que vous.`);
+    } else if (yourAge > myAge) {
+        console.log(`Vous avez ${difference} ans de plus que moi.`);
+    } else {
+        console.log(`Nous avons le même âge.`);
+    }
+    console.log();
+}
+compareAges();
+
+// 20. Vérification âge de conduite
+function ageconduite() {
+    let birthYear = 2005;
+    let currentYear = new Date().getFullYear();
+    let age = currentYear - birthYear;
+   
+    console.log(`Année de naissance: ${birthYear}`);
+    if (age >= 18) {
+        console.log(`Vous avez ${age} ans. Vous êtes assez âgé pour conduire`);
+    } else {
+        let yearsToWait = 18 - age;
+        console.log(`Vous avez ${age} ans. Vous pourrez conduire dans ${yearsToWait} ans.`);
+    }
+    console.log();
+}
+ageconduite();
+
+// 21. Calcul des secondes de vie
+function secondVie() {
+    let years = 75;
+    let secondsPerYear = 365.25 * 24 * 60 * 60; // Inclut les années bissextiles
+    let totalSeconds = years * secondsPerYear;
+    
+    console.log(`Années de vie: ${years}`);
+    console.log(`Vous avez vécu ${Math.round(totalSeconds)} secondes.\n`);
+}
+secondVie();
+
+// 22. Formats de date lisibles
+function formatsDate() {
+    let now = new Date();
+    let year = now.getFullYear();
+    let month = String(now.getMonth() + 1).padStart(2, '0');
+    let day = String(now.getDate()).padStart(2, '0');
+    let hours = String(now.getHours()).padStart(2, '0');
+    let minutes = String(now.getMinutes()).padStart(2, '0');
+    
+    //differents types d'écritures
+
+    console.log(`YYYY-MM-DD HH:mm : ${year}-${month}-${day} ${hours}:${minutes}`);
+    console.log(`DD-MM-YYYY HH:mm : ${day}-${month}-${year} ${hours}:${minutes}`);
+    console.log(`DD/MM/YYYY HH:mm : ${day}/${month}/${year} ${hours}:${minutes}\n`);
+}
+formatsDate();
+
+/// NIVEAU 3 ///
+
+// 23. Format d'heure avec padding
+function heure() {
+    let now = new Date();
+    let year = now.getFullYear();
+    let month = String(now.getMonth() + 1).padStart(2, '0');
+    let day = String(now.getDate()).padStart(2, '0');
+    let hours = String(now.getHours()).padStart(2, '0');
+    let minutes = String(now.getMinutes()).padStart(2, '0');
+    
+    console.log(`${year}-${month}-${day} ${hours}:${minutes}`);
+}
+heure();
+
+//// JOUR 4 ////
+
+/// NIVEAU 1 ///
+
+// 1. Vérification de l'âge pour conduire
+function ageConduite() 
+{   // pour tester les ages
+
+    let testAges = [30, 15, 18, 12];
+    
+    testAges.forEach(age => {
+        console.log(`Enter your age: ${age}`);
+        if (age >= 18) {
+            console.log("You are old enough to drive.");
+        } else {
+            let yearsLeft = 18 - age;
+            console.log(`You are left with ${yearsLeft} years to drive.`);
+        }
+        console.log();
+    });
+}
+ageConduite() 
+
+
+
+// 2. Comparaison d'âges
+function compareAges() 
+{
+    let myAge = 25;
+    
+    // Simulation avec différents âges utilisateur
+    let testYourAges = [30, 20, 25];
+    
+    testYourAges.forEach(yourAge => {
+        console.log(`My age: ${myAge}`);
+        console.log(`Enter your age: ${yourAge}`);
+        
+        if (yourAge > myAge) {
+            let difference = yourAge - myAge;
+            console.log(`You are ${difference} years older than me.`);
+        } else if (myAge > yourAge) {
+            let difference = myAge - yourAge;
+            console.log(`I am ${difference} years older than you.`);
+        } else {
+            console.log("We are the same age.");
+        }
+        console.log();
+    });
+}
+compareAges()
